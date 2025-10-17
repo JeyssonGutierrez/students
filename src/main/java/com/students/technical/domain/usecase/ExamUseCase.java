@@ -40,6 +40,7 @@ public class ExamUseCase implements ExamServicePort {
         validateField(title);
         validateField(description);
 
+
         List<Exam> examList = examPersistencePort.findAllExam();
 
         for (Exam examExisting: examList){
